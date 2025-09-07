@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <style>
+        body{
+            background-color: black;
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+         height: 100%;
+        }
+        .container{
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        text-align: center;
+       }
+       .box{
+        background-color: rgb(224, 132, 11);
+        text-align: center;
+        padding: 80px 80px ;
+        border-radius: 20px;
+        border: 4px solid rgb(218, 188, 188);
+          margin: 7rem;
+       }
+       .box:hover{
+        transform: scale(1.05);
+       }
+        .name{
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 2.5rem;
+        }
+        #l{
+        height: 50px;
+        width: 50px;
+        border-radius: 40px;
+         border: 2px solid black;
+       }
+       #l:hover{
+        transform: scale(0.9);
+       }
+       #x{
+         height:50px;
+        width: 50px;
+        border-radius: 40px;
+        margin-left: 10px;
+         border: 2px solid black;
+       }
+        #x:hover{
+        transform: scale(0.9);
+       }
+       #g{
+         height: 55px;
+        width: 90px;
+        border-radius: 40px;   
+       }
+        #g:hover{
+        transform: scale(0.9);
+       }
+       #pp{
+        height: 250px;
+        width: 140px;
+        border: 2px solid rgb(0, 0, 0);
+        border-radius: 10px;
+       }
+       
+       .but{
+        height: 2rem;
+        border-radius: 9px;
+        background-color: rgb(82, 51, 4);
+        color: white;
+        border: 1px solid white;
+        margin-bottom: 1rem;
+        margin-left: 1rem;
+        padding: 7px;
+       
+       }
+
+        .but:hover{
+           transform: scale(0.9); 
+        }
+       .logo{
+        display: flex;
+        margin: 5px;
+        justify-content: space-between;
+       
+       }
+       
+        
+    </style>
+</head>
+<body>
+        <div name="cont" class="container">
+            <div class="box">
+                <h2 class="name">  Sadiya Ansari</h2>
+                <img src="pp.jpg" alt="Profile Picture" id="pp">
+                <br>
+                <br>
+                <button class="but">View Portfolio</button>
+                <button class="but">Major Project</button>
+
+                <div class="logo">
+                    <img src="Linkedin.webp" alt="Linkedin" id="l">
+                    <img src="x.webp" alt="X img" id="x">
+                    <img src="R.png" alt="github img" id="g">
+                </div>
+            </div>
+        </div>
+</body>
+</html>
